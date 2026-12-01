@@ -91,17 +91,14 @@
         const carte = document.createElement("article");
         carte.className = "theme" + (t.pret === false ? " bientot" : "");
         carte.dataset.branche = t.domaine;
+        const nr = t.pret !== false && t.relu === false ? '<span class="non-relu" title="Chapitre pas encore relu par l\'enseignant : il peut contenir des erreurs ou des approximations.">*</span>' : "";
         carte.innerHTML = `
-          <div class="theme-haut">
-            <span class="chap">Vol. ${num(t).vol} · Chapitre <strong>${num(t).chap}</strong>${t.pret !== false && t.relu === false ? '<span class="non-relu" title="Chapitre pas encore relu par l\'enseignant : il peut contenir des erreurs ou des approximations.">*</span>' : ""}</span>
-          </div>
-          <div class="theme-bas">
-            <h3>${t.titre}</h3>
-            ${t.resume ? `<p>${t.resume}</p>` : ""}
-            <div class="liens">${t.pret === false
-              ? '<span class="bouton secondaire" style="cursor:default">Bientôt disponible</span>'
-              : `${t.apprentissage ? `<a class="bouton secondaire bouton-app" href="${base}theorie.html?mode=apprentissage">Apprentissage</a>` : ""}<a class="bouton secondaire" href="${base}theorie.html">Théorie</a><a class="bouton" href="${base}test.html" data-onglet>Entraînement</a>`}</div>
-          </div>`;
+          <span class="chap">Chapitre ${num(t).chap}${nr}</span>
+          <h3>${t.titre}</h3>
+          ${t.resume ? `<p title="${t.resume.replace(/"/g, "&quot;")}">${t.resume}</p>` : ""}
+          <div class="liens">${t.pret === false
+            ? '<span class="bientot-txt">Bientôt disponible</span>'
+            : `<a class="ic" href="${base}theorie.html" title="Théorie">📖<small>Théorie</small></a>${t.apprentissage ? `<a class="ic" href="${base}theorie.html?mode=apprentissage" title="Apprentissage">🎓<small>Apprendre</small></a>` : ""}<a class="ic" href="${base}test.html" title="Entraînement" data-onglet>✍️<small>Exercer</small></a>`}</div>`;
         grille.appendChild(carte);
       });
       g.appendChild(grille);

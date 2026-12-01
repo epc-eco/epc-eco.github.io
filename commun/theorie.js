@@ -129,8 +129,10 @@
   // Étapes d'une diapo.
   // Présentation : apparitions (.frag) puis onglets des schémas.
   // Apprentissage : dans l'ordre du texte, chaque bloc apparaît, puis ses mots-clés se dévoilent.
+  // Un .frag avec data-avec="x" n'est pas une étape : il apparaît avec le .frag data-etape="x" de la même diapo.
   function etapesDe(d) {
-    const frags = [...d.querySelectorAll(".frag")];
+    const tous = [...d.querySelectorAll(".frag")];
+    const frags = tous.filter((f) => !f.hasAttribute("data-avec"));
     const onglets = d.querySelector("[data-onglets]");
     const nbOnglets = onglets ? onglets.querySelectorAll(".schema-onglets button").length : 0;
     const actions = [];
@@ -148,7 +150,7 @@
       frags.forEach((f) => actions.push({ frag: f }));
     }
     for (let i = 1; i < nbOnglets; i++) actions.push({ onglet: i });
-    return { frags, onglets, actions, total: actions.length };
+    return { frags: tous, onglets, actions, total: actions.length };
   }
 
   /* ---------- État ---------- */
@@ -168,6 +170,10 @@
       if (a.frag) a.frag.classList.add("vu");
       if (a.mots) a.mots.forEach((b) => b.classList.remove("mot-cache"));
       if (a.onglet) onglet = a.onglet;
+    });
+    d.querySelectorAll(".frag[data-avec]").forEach((f) => {
+      const chef = d.querySelector('.frag[data-etape="' + f.dataset.avec + '"]');
+      f.classList.toggle("vu", !!(chef && chef.classList.contains("vu")));
     });
     if (onglets) choisirOnglet(onglets, onglet);
     d.querySelectorAll("[data-assemblage]").forEach((a) => assemblage(a, a.classList.contains("vu") ? "complet" : "zero"));
