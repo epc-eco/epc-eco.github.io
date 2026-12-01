@@ -122,12 +122,6 @@ window.QUESTIONS = {
     /* ============ 3. ÉVOLUTION ============ */
     {
       id: "e1", type: "choix", sujet: "Évolution des besoins", revoir: "evolution",
-      q: "D'après le graphique du cours, quelle part des dépenses était consacrée aux besoins vitaux en <b>1939</b> ?",
-      options: ["82 %", "41 %", "51 %", "18 %"],
-      correct: [0],
-    },
-    {
-      id: "e2", type: "choix", sujet: "Évolution des besoins", revoir: "evolution",
       q: "Comment la répartition des dépenses a-t-elle évolué entre 1939 et 2007 ?",
       options: [
         "La part des besoins vitaux a diminué, celle des autres besoins a augmenté",
@@ -136,10 +130,10 @@ window.QUESTIONS = {
         "Les autres besoins ont disparu",
       ],
       correct: [0],
-      explication: "De 82 % en 1939 à 41 % en 2007 pour les besoins vitaux : la part a été divisée par deux.",
+      explication: "De 82 % en 1939 à 41 % de nos jours pour les besoins vitaux : la part a été divisée par deux.",
     },
     {
-      id: "e3", type: "choix", sujet: "Évolution des besoins", revoir: "evolution",
+      id: "e2", type: "choix", sujet: "Évolution des besoins", revoir: "evolution",
       q: "Comment expliquer que la part des besoins vitaux diminue ?",
       options: [
         "Les revenus ont augmenté : une fois les besoins vitaux couverts, on dépense davantage pour les autres besoins",
@@ -149,11 +143,6 @@ window.QUESTIONS = {
       ],
       correct: [0],
       explication: "Quand le revenu augmente, la part consacrée à l'alimentation diminue : c'est la <b>loi d'Engel</b>. On ne mange pas moins, mais le reste du budget grandit.",
-    },
-    {
-      id: "e4", type: "trous", sujet: "Évolution des besoins", revoir: "evolution",
-      q: "Complétez.",
-      texte: "En 1939, les besoins vitaux représentaient [[*82 %|41 %|51 %]] des dépenses. En 2007, ils n'en représentaient plus que [[*41 %|82 %|67 %]]. Les autres besoins sont donc devenus [[*majoritaires|minoritaires|inexistants]].",
     },
 
     /* ============ 4. TYPES DE BIENS ============ */
@@ -340,14 +329,7 @@ window.QUESTIONS = {
       correct: [0],
     },
     {
-      id: "r3", type: "choix", sujet: "Rémunération des facteurs", revoir: "remuneration",
-      q: "Que reçoit l'entreprise en échange des biens et services qu'elle vend ?",
-      options: ["Le prix de vente", "Un salaire", "Des intérêts", "Un loyer"],
-      correct: [0],
-      explication: "Avec le prix de vente, elle paie les autres facteurs. Ce qui reste est le bénéfice.",
-    },
-    {
-      id: "r4", type: "vf", sujet: "Rémunération des facteurs", revoir: "remuneration",
+      id: "r3", type: "vf", sujet: "Rémunération des facteurs", revoir: "remuneration",
       q: "Vrai ou faux ?",
       items: [
         { t: "Le salaire rémunère le facteur travail.", v: true },
@@ -374,18 +356,18 @@ window.QUESTIONS = {
     {
       id: "x3", type: "choix", sujet: "Cas pratique", revoir: "facteurs",
       q: "Un hôtel au bord du lac de Neuchâtel attire ses clients grâce à sa vue exceptionnelle. De quel facteur de production profite-t-il surtout ?",
-      options: ["Le sol (l'emplacement)", "Le travail", "Le capital financier", "L'esprit d'entreprise"],
+      options: ["Le sol", "Le travail", "Le capital financier", "L'esprit d'entreprise"],
       correct: [0],
     },
     {
       id: "x4", type: "choix", sujet: "Cas pratique", revoir: "remuneration",
-      q: "Sara ouvre un café. Elle emprunte 50 000 francs à sa banque. Que devra-t-elle verser à la banque en plus du remboursement ?",
+      q: "Sara ouvre un café. Elle emprunte 50'000 francs à sa banque. Que devra-t-elle verser à la banque en plus du remboursement ?",
       options: ["Des intérêts", "Un salaire", "Un loyer", "Son bénéfice"],
       correct: [0],
     },
     {
       id: "x5", type: "ouverte", sujet: "Cas pratique", revoir: "biens",
-      q: "Choisissez un objet que vous possédez. Classez-le selon tous les critères vus (libre ou économique, bien ou service, consommation ou production) et indiquez le besoin qu'il satisfait.",
+      q: "Classez votre smartphone selon tous les critères vus (libre ou économique, bien ou service, consommation ou production) et indiquez le besoin qu'il satisfait.",
       modele: "<i>Exemple</i> : mon smartphone est un bien <b>économique</b> (il a un prix), <b>matériel</b> (on peut le toucher) et de <b>consommation</b> (il satisfait directement mon besoin). Il répond à un besoin <b>social</b> : communiquer avec les autres.",
     },
   ],
