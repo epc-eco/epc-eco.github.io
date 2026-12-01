@@ -396,7 +396,7 @@ window.QUESTIONS = {
       items: [
         { t: "La 13e rente AVS a été acceptée par le peuple en mars 2024.", v: true },
         { t: "Elle sera versée pour la première fois en décembre 2026.", v: true },
-        { t: "Pour la financer, le Parlement propose de relever la TVA de 8,1 % à 8,5 %.", v: true, note: "Le peuple vote le 29 novembre 2026 ; la hausse entrerait en vigueur au plus tôt en 2028." },
+        { t: "Pour la financer, le Parlement a proposé de relever la TVA de 8,1 % à 8,5 %.", v: true, note: "Le 29 novembre 2026, le peuple a rejeté cette hausse à 55,9 % : le financement reste à trouver." },
         { t: "La politique sociale ne concerne que les retraités.", v: false, note: "Elle concerne aussi le logement, la santé, la formation, le chômage, l'invalidité…" },
       ],
     },

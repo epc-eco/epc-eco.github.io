@@ -366,7 +366,7 @@ window.QUESTIONS = {
     },
     {
       id: "f5", type: "tableau", sujet: "Actualités fiscales", revoir: "systeme",
-      q: "Quel sujet a été (ou sera) soumis au vote cette année-là ?",
+      q: "Quel sujet a été soumis au vote cette année-là ?",
       colonnes: ["2023", "2025", "2026"],
       lignes: [
         { t: "Un impôt minimum de 15 % pour les très grandes entreprises (OCDE)", c: [0] },
